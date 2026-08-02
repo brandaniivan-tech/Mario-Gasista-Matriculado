@@ -1,0 +1,6 @@
+{
+  "name": "Mario Gasista Matriculado",
+  "description": "Landing page profesional para Mario Gasista Matriculado en Zona Norte y CABA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
